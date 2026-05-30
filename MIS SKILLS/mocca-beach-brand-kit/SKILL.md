@@ -14,7 +14,7 @@ description: Aplicar la identidad visual y tono de comunicación de MOCCA BEACH 
 **Instagram:** @mocca_beach  
 **Facebook:** facebook.com/moccabeach  
 **Código descuento:** MOCCA10 (10% OFF primera compra)  
-**Precio promedio:** S/. 215 – S/. 278 PEN por prenda  
+**Precio promedio:** S/. 140 – S/. 278 PEN por prenda  
 **Slogan de marca:** *"Quality in each Swimsuit"*  
 **Frase institucional:** *"Descubre la elegancia y el estilo con Mocca"*
 
