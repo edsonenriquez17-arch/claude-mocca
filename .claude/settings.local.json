@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(gh auth *)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\141532\\\\OneDrive\\\\Desktop\\\\CLAUDE MOCCA\\\\MIS SKILLS\" -Recurse | Select-Object FullName | Head-Object 30 2>&1; Get-ChildItem \"C:\\\\Users\\\\141532\\\\OneDrive\\\\Desktop\\\\CLAUDE MOCCA\\\\MIS SKILLS\" -Recurse | Select-Object -First 30 | ForEach-Object { $_.FullName })",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); gh auth status 2>&1)"
+    ]
+  }
+}
